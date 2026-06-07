@@ -3,16 +3,16 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "dev:sandbox": "wrangler pages dev dist --d1=nurani-production --local --ip 0.0.0.0 --port 3000",
+    "dev:sandbox": "wrangler pages dev dist --d1=nurani-os-production --local --ip 0.0.0.0 --port 3000",
     "build": "vite build",
     "preview": "wrangler pages dev dist",
     "deploy": "npm run build && wrangler pages deploy dist --project-name nurani-aaas",
     "cf-typegen": "wrangler types --env-interface CloudflareBindings",
-    "db:migrate:local": "wrangler d1 migrations apply nurani-production --local",
-    "db:migrate:prod": "wrangler d1 migrations apply nurani-production",
-    "db:seed": "wrangler d1 execute nurani-production --local --file=./seed.sql",
+    "db:migrate:local": "wrangler d1 migrations apply nurani-os-production --local",
+    "db:migrate:prod": "wrangler d1 migrations apply nurani-os-production",
+    "db:seed": "wrangler d1 execute nurani-os-production --local --file=./seed.sql",
     "db:reset": "rm -rf .wrangler/state/v3/d1 && npm run db:migrate:local && npm run db:seed",
-    "db:console:local": "wrangler d1 execute nurani-production --local",
+    "db:console:local": "wrangler d1 execute nurani-os-production --local",
     "clean-port": "fuser -k 3000/tcp 2>/dev/null || true"
   },
   "dependencies": {

@@ -22,7 +22,8 @@
   - Multi-tenant ready (scoped by `pesantren_id`)
 
 ## 🌐 URLs
-- **Production**: _(akan diisi setelah deploy Cloudflare Pages)_
+- **Production**: https://nurani-aaas.pages.dev
+- **Latest deploy**: https://d2518135.nurani-aaas.pages.dev
 - **GitHub**: _(akan diisi setelah push)_
 - **Sandbox dev**: lihat output `GetServiceUrl` (port 3000)
 

@@ -23,8 +23,9 @@
 
 ## 🌐 URLs
 - **Production**: https://nurani-aaas.pages.dev
-- **Latest deploy**: https://d2518135.nurani-aaas.pages.dev
-- **GitHub**: _(akan diisi setelah push)_
+- **Custom domain**: https://nurani.sparkmind.web.id
+- **Latest deploy**: https://07c257bf.nurani-aaas.pages.dev
+- **GitHub**: https://github.com/ganihypha/Nurani-Aaas
 - **Sandbox dev**: lihat output `GetServiceUrl` (port 3000)
 
 ## 🧩 Functional Entry URIs
